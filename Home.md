@@ -7,4 +7,3 @@ Google Chrome
 Practice a Language  
 
 [Notepad Online](https://chrome.google.com/webstore/detail/notepad-online/nofepkcoibolggileilfiimccamagcfa)  
-Notepad Online
