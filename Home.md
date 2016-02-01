@@ -7,3 +7,5 @@ Google Chrome
 Practice a Language  
 
 [Notepad Online](https://chrome.google.com/webstore/detail/notepad-online/nofepkcoibolggileilfiimccamagcfa)  
+
+[DocHub](https://chrome.google.com/webstore/detail/dochub-edit-and-sign-pdf/adgncicbhbjfpijkdmbijninnhnmiblj?hl=zh-TW) - Edit and Sign PDF Documents  
