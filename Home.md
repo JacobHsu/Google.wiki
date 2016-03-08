@@ -3,6 +3,9 @@ Welcome to the Google wiki!
 
 Google Chrome
 ----
+[Black Menu for Google](https://chrome.google.com/webstore/detail/black-menu-for-google/eignhdfgaldabilaaegmdfbajngjmoke?hl=zh-TW) The easiest access to the Google universe
+
+
 [Lingua.ly](https://chrome.google.com/webstore/detail/lingualy-practice-a-langu/iilcekgoelpgecpjnnoikhbleipnjdhf/related)
 Practice a Language  
 
