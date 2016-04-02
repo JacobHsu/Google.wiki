@@ -23,3 +23,8 @@ Practice a Language
 [Earth View from Google Earth](https://chrome.google.com/webstore/detail/earth-view-from-google-ea/bhloflhklmhfpedakmangadcdofhnnoh)  
 [Google Art Project](https://chrome.google.com/webstore/detail/google-art-project/akimgimeeoiognljlfchpbkpfbmeapkh)
 
+
+# Developer
+
+RWD [Google 推出免費工具 Resizer 測試網站在電腦、平板電腦及手機顯示效果](https://free.com.tw/google-resizer/)
+
