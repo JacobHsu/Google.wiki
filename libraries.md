@@ -1,0 +1,1 @@
+[Google Hosted Libraries](https://developers.google.com/speed/libraries/#libraries) is a stable, reliable, high-speed, globally available content distribution network for the most popular, open-source JavaScript libraries.
