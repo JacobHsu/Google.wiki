@@ -17,6 +17,7 @@
 [如何追蹤站外連結的事件點擊次數？](http://www.astralweb.com.tw/google-analytics-tracking-code/)  
 > if you use ga.js ("traditional" asynchronous code) you have to use _gaq.push. If you use analytics.js you need to use ga send.
 
+[Adding analytics.js to Your Site](https://developers.google.com/analytics/devguides/collection/analyticsjs/)  
 [Complete Web Upgrade: ga.js / dc.js to analytics.js](https://developers.google.com/analytics/devguides/collection/upgrade/reference/gajs-analyticsjs)  
 
 ```
