@@ -9,3 +9,11 @@
 [事件跟踪](https://developers.google.com/analytics/devguides/collection/analyticsjs/events?hl=zh-cn)  
 [Event Tracking in Google Analytics – Complete Guide](https://www.optimizesmart.com/event-tracking-guide-google-analytics-simplified-version/)  
 [Google Analytics universal 通用版 事件 Event Tracking 進階教學](http://www.9i543.com/14795/analytics)  
+
+
+[如何追蹤站外連結的事件點擊次數？](http://www.astralweb.com.tw/google-analytics-tracking-code/)  
+```
+<a href="https://www.youtube.com/verify" target="_blank" onClick="ga('send', 'event', 'Link', 'Click', 'youtube verify');">通過驗證</a>   
+
+<a href="https://www.youtube.com/verify" target="_blank" onClick="_gaq.push(['_trackEvent', 'Link', 'Click', 'youtube verify', 10, false]);">通過驗證</a>  
+```
