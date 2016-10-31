@@ -12,6 +12,7 @@
 
 
 [如何追蹤站外連結的事件點擊次數？](http://www.astralweb.com.tw/google-analytics-tracking-code/)  
+> if you use ga.js ("traditional" asynchronous code) you have to use _gaq.push. If you use analytics.js you need to use ga send.
 ```
 <a href="https://www.youtube.com/verify" target="_blank" onClick="ga('send', 'event', 'Link', 'Click', 'youtube verify');">通過驗證</a>   
 
