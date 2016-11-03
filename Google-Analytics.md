@@ -1,9 +1,12 @@
+Course
+===
 [Google Analytics Conversion University](https://www.youtube.com/playlist?list=PL7A3D1AADD1119303)  
 [Google Analytics Academy ](https://analyticsacademy.withgoogle.com/)  
+[Google Analytics for Udemy – Unofficial](https://www.udemy.com/unofficial-google-analytics-for-udemy)  
 
+Notes
+===
 [Google 試算表自動跑 Google Analytics 分析圖表教學](http://www.playpcesor.com/2015/01/google-sheets-google-analytics.html)  
-
-
 [所有網站管理者應該知道的六個Google Analytics技巧](http://www.arno.tw/6-advanced-google-analytics-tricks-site-owners-know/)
 
 
