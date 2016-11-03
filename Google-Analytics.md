@@ -28,6 +28,6 @@ Notes
 
 <a href="https://www.youtube.com/verify" target="_blank" onClick="_gaq.push(['_trackEvent', 'Link', 'Click', 'youtube verify', 10, false]);">通過驗證</a>  
 ```
-
+[tracking href click with angular.js and google analytics](http://stackoverflow.com/questions/29659586/tracking-href-click-with-angular-js-and-google-analytics)  
 
 [Google Tag Manager 標記管理工具](http://www.9i543.com/22242/analytics)
