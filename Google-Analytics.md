@@ -32,7 +32,7 @@ Notes
 
 [Google Tag Manager 標記管理工具](http://www.9i543.com/22242/analytics)
 
-Google Tag Manager是另一款需要一點時間學的標記管理系統，常被用來設定Google Analytics的網頁事件追蹤
+Google Tag Manager是標記管理系統，常被用來設定Google Analytics的網頁事件追蹤
 
 
 QA
