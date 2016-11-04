@@ -36,6 +36,7 @@ Notes
 > Google Tag Manager是標記管理系統，常被用來設定Google Analytics的網頁事件追蹤
 
 Udemy  [Google Tag Manager for Beginners](https://www.udemy.com/google-tag-manager-for-beginners)  
+[[Google Tag Manager教學]Event事件追蹤-分析網站連結點擊量](https://www.williamformosa.com/google-analytics-event/)  
 
 QA
 ===
