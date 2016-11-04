@@ -37,6 +37,9 @@ Notes
 
 Udemy  [Google Tag Manager for Beginners](https://www.udemy.com/google-tag-manager-for-beginners)  
 [[Google Tag Manager教學]Event事件追蹤-分析網站連結點擊量](https://www.williamformosa.com/google-analytics-event/)  
+
+1. [觸發條件] 建立  click   
+2. [代碼] 建立 類型GA分析 觸發條件 指定click  
 `element text 代表連結裡面的文字 <a href="" title="" id="" class="" >text</a>`
 
 QA
