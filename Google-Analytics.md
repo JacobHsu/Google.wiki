@@ -37,6 +37,7 @@ Notes
 
 Udemy  [Google Tag Manager for Beginners](https://www.udemy.com/google-tag-manager-for-beginners)  
 [[Google Tag Manager教學]Event事件追蹤-分析網站連結點擊量](https://www.williamformosa.com/google-analytics-event/)  
+`element text 代表連結裡面的文字 <a href="" title="" id="" class="" >text</a>`
 
 QA
 ===
