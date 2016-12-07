@@ -45,3 +45,11 @@ Udemy  [Google Tag Manager for Beginners](https://www.udemy.com/google-tag-manag
 QA
 ===
 [跳出率](http://www.yesharris.com/google-analytics-bounce-rate/)  
+
+
+Angular
+===
+`controller('AppCtrl', ['$scope', '$window',`
+```
+$window.ga('send', 'event', 'Login', 'click', 'Google Login');
+```
