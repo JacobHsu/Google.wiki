@@ -7,6 +7,7 @@ Course
 [Google Analytics Conversion University](https://www.youtube.com/playlist?list=PL7A3D1AADD1119303)  
 [Google Analytics Academy ](https://analyticsacademy.withgoogle.com/)  
 [Google Analytics for Udemy – Unofficial](https://www.udemy.com/unofficial-google-analytics-for-udemy)  
+[用 Google 試算表上的 GA 外掛程式跑出名符其實的自訂報表](http://ga.awoo.com.tw/google-sheets-add-on/)  
 
 Notes
 ===
