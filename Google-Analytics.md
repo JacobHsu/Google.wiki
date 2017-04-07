@@ -65,7 +65,10 @@ $window.ga('send', 'event', 'Login', 'click', 'Google Login');
 ===
 [如何標註廣告流量](https://www.365shop.com.tw/news_view.php?id=31379)  
 
-
+adv
+===
+[如何在wordpress網站使用自訂維度進一步分析您的網站](http://www.astralweb.com.tw/set-up-custom-dimensions-in-wordpress/)  
+[如何檢視Google分析自訂維度的報表資料](http://www.astralweb.com.tw/how-to-access-custom-dimensions-in-google-analytics/)  
 
 Others
 ===
