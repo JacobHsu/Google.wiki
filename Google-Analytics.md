@@ -1,3 +1,5 @@
+[Google Search Console](https://www.google.com/webmasters/tools/home?hl=zh-tw) 使用Search Console 監控貴網站的Google 搜尋結果資料。
+
 
 [Measurement Protocol](https://developers.google.com/analytics/devguides/collection/protocol/v1/?hl=zh-cn) php-ga   
 :rocket: [php-UA.php](https://gist.github.com/walkergv/9844637)  
