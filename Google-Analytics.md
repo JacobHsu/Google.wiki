@@ -69,6 +69,7 @@ $window.ga('send', 'event', 'Login', 'click', 'Google Login');
 
 adv
 ===
+[自訂維度－讓 GA 分析增加更多可能](https://blog.dcplus.com.tw/marketing-knowledge/optimizer/71382)  
 [如何在wordpress網站使用自訂維度進一步分析您的網站](http://www.astralweb.com.tw/set-up-custom-dimensions-in-wordpress/)  
 [如何檢視Google分析自訂維度的報表資料](http://www.astralweb.com.tw/how-to-access-custom-dimensions-in-google-analytics/)  
 
